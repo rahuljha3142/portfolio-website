@@ -3,8 +3,9 @@ import './Projects.css';
 
 // 1. IMPORT YOUR PROJECT IMAGES
 // Add your screenshots to src/assets/images/ and change the file names here
-import schoolImage from '../../assets/images/school-project.png'; // <-- CHANGE THIS
-import tunedinImage from '../../assets/images/tunedin-project.png'; // <-- CHANGE THIS
+import schoolImage from '../../assets/images/school-project.png'; 
+import tunedinImage from '../../assets/images/tunedin-project.png'; 
+import weatherImage from '../../assets/images/weather-app.png';
 // import commentToolImage from '../../assets/images/comment-tool-project.png'; 
 
 function Projects() {
@@ -78,6 +79,26 @@ function Projects() {
             </div>
             <div className="project-links">
               <a href="#" className="project-link">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        {/* Project 4: Weather App */}
+        <div className="project-card">
+          <img src={weatherImage} alt="Weather App" className="project-image" />
+          <div className="project-content">
+            <h3 className="project-title">Real-Time Weather App</h3>
+            <p className="project-description">
+              A dynamic weather application that fetches real-time meteorological data using the OpenWeatherMap API. Features include search functionality by city, dynamic background changes based on weather conditions, and 5-day forecasting.
+            </p>
+            <div className="project-tech-stack">
+              <span>React.js</span>
+              <span>OpenWeatherMap API</span>
+              <span>CSS3</span>
+              <span>Axios</span>
+            </div>
+            <div className="project-links">
+              <a href="https://weather-app-ruby-nine-82.vercel.app/" target='_blank' className="project-link">Live Demo</a>
             </div>
           </div>
         </div>
